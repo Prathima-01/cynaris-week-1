@@ -1,1 +1,1 @@
-Original content
+Content from conflict-demo branch
